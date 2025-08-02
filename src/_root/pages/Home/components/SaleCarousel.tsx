@@ -3,8 +3,12 @@ import { Link } from "react-router-dom";
 const SaleCarousel: React.FC = () => {
   return (
     <>
+
+    <div className="w-[1600px]">
+
+    </div>
       {/* Black Background Slider */}
-      <div className="slider bg-black z-0 transform -rotate-6">
+      <div className="slider w-full max-w-[1600px] mx-auto px-4 bg-black z-0 transform -rotate-6 absolute  top-[100px]">
         <div className="slides-track">
           {Array.from({ length: 14 }).map((_, index) => (
             <div
@@ -20,7 +24,7 @@ const SaleCarousel: React.FC = () => {
       </div>
 
       {/* Green Background Slider */}
-      <div className="slider bg-[#ADFF00] text-black z-10 transform rotate-6">
+      <div className="slider bg-[#ADFF00] text-black z-10 transform rotate-6 absolute top-[10px]">
         <div className="slides-track2 text-black">
           {Array.from({ length: 14 }).map((_, index) => (
             <div

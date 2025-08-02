@@ -7,6 +7,9 @@
   "cta_Courses": "Courses",
   "Sale_banner": "25% DISCOUNT ON ALL COURSES!!!",
    "button": {
-    "more": "more"
-  }
+    "more": "More"
+  },
+  "sign_up": "Sign up",
+  "Choose_field-taxt" : "Do you struggle to find the right field for yourself?"
+
 }
